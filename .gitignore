@@ -1,0 +1,40 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Compiled binaries and object files
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+compile_commands.json
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary benchmark and test data
+dupfind_benchmark_*/
+benchmark_temp/
+test_temp/
+*_test_data/
+
+# Generated reports
+/*.json
+
+# Operating system files
+.DS_Store
+Thumbs.dbThumbs.db
+*_test/
