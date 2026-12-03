@@ -1,6 +1,6 @@
 # dupfind
 
-**A Cross-Platform Duplicate File Finder Built with C++20**
+**A Duplicate File Finder Built with C++20**
 
 `dupfind` is a command-line utility that identifies duplicate files by combining file-size grouping, SHA-256 hashing, and byte-by-byte content verification.
 
@@ -134,7 +134,7 @@ The project has been developed and benchmarked in Ubuntu under WSL2. Native Wind
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/NiteenDigarse/dupfind.git
 cd dupfind
 ```
 
@@ -253,13 +253,9 @@ The JSON report uses schema version `1`.
 
 The estimated recoverable space is calculated as:
 
-\[
-\text{Recoverable Space} =
-\sum_{i=1}^{n}
-(\text{File Count}_i - 1)
-\times
-\text{File Size}_i
-\]
+```text
+Recoverable Space = Σ (Duplicate File Count - 1) × File Size
+```
 
 One copy of each duplicate group is assumed to be retained.
 
@@ -360,7 +356,7 @@ Detailed project documentation is available under `docs/`:
 
 **Version:** 1.0.0
 
-**Status:** v1.0.0 development and validation
+**Status:** Initial public release
 
 The project focuses on reliable duplicate detection, safe filesystem handling, and reproducible testing.
 
